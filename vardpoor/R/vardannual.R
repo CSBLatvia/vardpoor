@@ -447,7 +447,7 @@ vardannual <- function(Y, H, PSU, w_final, ID_level1,
                                        names(country), "yearg", "Nrs"))
   subpm <- names(subperiods)
   
-  subn <- data.table(years, subperiods, Dom)
+  subn <- data.table(years, subperiods)
   subn <- subn[, .N, by = c(names(subn))]
   subn <- max(subn[, .N, by = names(years)][["N"]])
   
